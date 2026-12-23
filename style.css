@@ -12,4 +12,31 @@ h1 {
     color: #2c3e50;
     border-bottom: 2px solid #d4c5b2;
     padding-bottom: 8px;
+}body {
+    background-color: #f9f6f0;
+    font-family: sans-serif;
+    color: #333333;
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 32px;
+    background-color: #f9f6f0;
+}
+
+h1 {
+    color: #2c2c2c;
+    border-bottom: 2px solid #d8cfc4;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
 }
